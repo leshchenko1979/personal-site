@@ -70,7 +70,7 @@ window.L1979_PROJECTS = [
     },
     links: [
       {
-        url: "https://github.com/alexeyleshchenko/fast_bitrix24",
+        url: "https://github.com/leshchenko1979/fast_bitrix24",
         label: { ru: "GitHub", en: "GitHub" },
       },
     ],
@@ -86,7 +86,7 @@ window.L1979_PROJECTS = [
     },
     links: [
       {
-        url: "https://github.com/alexeyleshchenko/fast-mcp-telegram",
+        url: "https://github.com/leshchenko1979/fast-mcp-telegram",
         label: { ru: "GitHub", en: "GitHub" },
       },
       {

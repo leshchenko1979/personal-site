@@ -29,10 +29,10 @@ Consumer-facing services: bots, proxies, platforms.
 
 Developer tools and APIs for agents and automation.
 
-- **[fast_bitrix24](https://github.com/alexeyleshchenko/fast_bitrix24)** — Python Bitrix24 REST wrapper: parallel batches, autothrottling, one-line list helpers. [`pip install fast-bitrix24`](https://pypi.org/project/fast-bitrix24/)
-- **[TG MCP](https://github.com/alexeyleshchenko/fast-mcp-telegram)** — multi-tenant MCP gateway for Telegram: eight agent tools plus an MTProto bridge. [`pip install fast-mcp-telegram`](https://pypi.org/project/fast-mcp-telegram/) · [setup](https://tg-mcp.l1979.ru/setup)
-- **[ai-gateway](https://github.com/alexeyleshchenko/ai-gateway)** — OpenAI-compatible API gateway.
-- **[pdf-extract](https://github.com/alexeyleshchenko/pdf-extract)** — PDF text extraction.
+- **[fast_bitrix24](https://github.com/leshchenko1979/fast_bitrix24)** — Python Bitrix24 REST wrapper: parallel batches, autothrottling, one-line list helpers. [`pip install fast-bitrix24`](https://pypi.org/project/fast-bitrix24/)
+- **[TG MCP](https://github.com/leshchenko1979/fast-mcp-telegram)** — multi-tenant MCP gateway for Telegram: eight agent tools plus an MTProto bridge. [`pip install fast-mcp-telegram`](https://pypi.org/project/fast-mcp-telegram/) · [setup](https://tg-mcp.l1979.ru/setup)
+- **[ai-gateway](https://github.com/leshchenko1979/ai-gateway)** — OpenAI-compatible API gateway.
+- **[pdf-extract](https://github.com/leshchenko1979/pdf-extract)** — PDF text extraction.
 
 ## Site
 
