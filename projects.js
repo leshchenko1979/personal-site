@@ -43,6 +43,10 @@ window.L1979_PROJECTS = [
     },
     links: [
       {
+        url: "https://tinder.l1979.ru",
+        label: { ru: "Сайт", en: "Website" },
+      },
+      {
         url: "https://t.me/real_estate_tinder_bot",
         label: { ru: "Открыть бота", en: "Open bot" },
       },

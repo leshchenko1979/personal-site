@@ -22,7 +22,7 @@ Consumer-facing services: bots, proxies, platforms.
 
 - **[AI Antispam](https://ai-antispam.ru)** — a Telegram bot that moderates spam by message meaning and sender profile, not just blacklists.
 - **[Miidas](https://miidas.ru)** — a Telegram accounting assistant for money, taxes, and forms, grounded in chat context.
-- **[Business Tinder](https://t.me/real_estate_tinder_bot)** — matching for real-estate and investing: profile, match, next step, no cold spam.
+- **[Business Tinder](https://tinder.l1979.ru)** — matching for real-estate and investing: profile, match, next step, no cold spam. [Bot](https://t.me/real_estate_tinder_bot).
 - **[tgproxy](https://tgproxy.l1979.ru)** — a public list of working Telegram proxies, refreshed automatically.
 
 ## IT & AI
